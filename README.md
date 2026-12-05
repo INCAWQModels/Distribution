@@ -1,5 +1,5 @@
 # Distribution
-Documentation, executables and model set ups
+Documentation, executables and model set ups. This repository contains working files for INCA and PERSiST model redevelopment
 
 ## Model descriptions for:
 
